@@ -106,3 +106,14 @@ section:not(.dark) .stats div { background: var(--navy); color: var(--lime); }
 .chips { display: flex; flex-wrap: wrap; gap: .75rem; list-style: none; padding: 0; }
 .chips li { background: var(--navy); color: #fff; border-radius: 999px; padding: .5rem 1.25rem; }
 @media (prefers-reduced-motion: reduce) { .slider { scroll-behavior: auto; } }
+
+/* Header and footer */
+nav { flex-wrap: wrap; align-items: center; }
+.btn.small { padding: .4rem 1rem; font-size: .9rem; }
+nav a.small:hover { color: var(--navy); }
+footer { border-top: 4px solid var(--lime); }
+.foot { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.foot img { width: 200px; margin-bottom: 1rem; }
+.foot h2 { font-size: 1rem; color: var(--lime); margin-bottom: .75rem; }
+.foot nav { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: .25rem; }
+.copy { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ffffff22; font-size: .85rem; }

@@ -1,5 +1,5 @@
 // Paste your Formspree URL here, e.g. https://formspree.io/f/abcdwxyz
-const ENDPOINT = '';
+const ENDPOINT = 'https://formspree.io/f/mjyrpnbd';
 
 const PERSONAL = /@(gmail|googlemail|yahoo|ymail|outlook|hotmail|live)\./i;
 const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
