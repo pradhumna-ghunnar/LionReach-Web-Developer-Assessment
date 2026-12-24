@@ -1,6 +1,6 @@
 # LionReach Web Developer Assessment
 
-Live site: https://pradhumna-ghunnar.github.io/LionReach-Web-Developer-Assessment/
+Live site: https://pradhumna-ghunnar.github.io/lionreach-assessment/
 
 ## Section 1: Campaign website
 Two pages (`index.html`, `case-study.html`) in plain HTML, CSS and JavaScript. No build step.
