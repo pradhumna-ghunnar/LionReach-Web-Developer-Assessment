@@ -1,0 +1,20 @@
+name: Weekly lead summary
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # Monday 09:00 IST
+  workflow_dispatch:
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python automation/clean_leads.py
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lead-report
+          path: output/
